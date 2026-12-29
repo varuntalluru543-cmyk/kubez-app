@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d0a">
+  <title>KUBEZ | Gaming Community</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #080d0a;
+      color: #f1f5f2;
+      font-family: 'Rajdhani', sans-serif;
+      min-height: 100vh;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+      border-bottom: 1px solid #26352b;
+    }
+
+    .logo {
+      font: 800 27px 'Orbitron', sans-serif;
+      letter-spacing: 2px;
+    }
+
+    .logo span { color: #39f58a; }
+
+    .status {
+      color: #39f58a;
+      font-size: 14px;
+      letter-spacing: 1px;
+    }
+
+    main { padding: 28px 20px 100px; max-width: 700px; margin: auto; }
+
+    .welcome {
+      margin: 25px 0 30px;
+    }
+
+    .welcome small {
+      color: #39f58a;
+      letter-spacing: 3px;
+      font-size: 13px;
+    }
+
+    h1 {
+      font: 800 clamp(32px, 9vw, 48px) 'Orbitron', sans-serif;
+      margin: 12px 0;
+    }
+
+    h1 span { color: #39f58a; }
+
+    .welcome p {
+      color: #a5b3a9;
+      font-size: 18px;
+    }
+
+    .section-title {
+      font: 700 19px 'Orbitron', sans-serif;
+      margin-bottom: 15px;
+    }
+
+    .card {
+      background: linear-gradient(145deg, #17221a, #101712);
+      border: 1px solid #293b2f;
+      border-radius: 15px;
+      padding: 20px;
+      margin-bottom: 18px;
+    }
+
+    .card p { color: #b5c2b8; font-size: 17px; }
+
+    .games {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .game {
+      padding: 19px 12px;
+      border-radius: 12px;
+      background: #151e18;
+      border: 1px solid #293b2f;
+      text-align: center;
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .game span {
+      display: block;
+      color: #39f58a;
+      font-size: 12px;
+      margin-top: 5px;
+      letter-spacing: 1px;
+    }
+
+    .action {
+      display: block;
+      width: 100%;
+      border: 0;
+      border-radius: 9px;
+      padding: 15px;
+      margin-top: 15px;
+      background: #39f58a;
+      color: #07120b;
+      font: 800 15px 'Orbitron', sans-serif;
+      cursor: pointer;
+    }
+
+    nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      display: flex;
+      justify-content: space-around;
+      padding: 13px 5px;
+      background: #101712;
+      border-top: 1px solid #293b2f;
+    }
+
+    nav a {
+      color: #a5b3a9;
+      text-decoration: none;
+      font-size: 14px;
+      text-align: center;
+    }
+
+    nav a.active { color: #39f58a; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">KUBE<span>Z</span></div>
+    <div class="status">● ONLINE</div>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <small>WELCOME TO YOUR WORLD</small>
+      <h1>PLAY. CONNECT.<br><span>CONQUER.</span></h1>
+      <p>Your game. Your squad. Your world.</p>
+    </section>
+
+    <section class="card">
+      <div class="section-title">YOUR GAMING HUB</div>
+      <p>Meet gamers, build your squad, share your best moments and create your gaming identity.</p>
+      <button class="action" onclick="alert('Welcome to KUBEZ! More features coming soon.')">
+        EXPLORE KUBEZ
+      </button>
+    </section>
+
+    <section style="margin-top:30px">
+      <div class="section-title">POPULAR GAMES</div>
+      <div class="games">
+        <div class="game">VALORANT<span>FPS</span></div>
+        <div class="game">BGMI<span>BATTLE ROYALE</span></div>
+        <div class="game">FREE FIRE<span>BATTLE ROYALE</span></div>
+        <div class="game">MINECRAFT<span>SANDBOX</span></div>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:25px">
+      <div class="section-title">FIND YOUR SQUAD</div>
+      <p>Your next gaming teammates are waiting. Connect with the community and build your crew.</p>
+    </section>
+  </main>
+
+  <nav>
+    <a class="active" href="#">⌂<br>Home</a>
+    <a href="#">◎<br>Community</a>
+    <a href="#">✉<br>Chats</a>
+    <a href="#">◉<br>Profile</a>
+  </nav>
+
+</body>
+</html>
